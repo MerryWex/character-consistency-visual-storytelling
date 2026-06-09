@@ -1,0 +1,68 @@
+{
+  "global_style": "clean 2D cartoon style, thick outlines, flat colors",
+  "global_negative": "photorealistic, anime, 3d render, blurry, low quality, deformed, bad hands, different outfit",
+
+  "meta": {
+    "seed": 7200,
+    "num_candidates": 12
+  },
+
+  "characters": [
+    {
+      "id": "fox_tomi",
+      "lora_path": "loras/fox_tomi",
+      "lora_scale": 0.95,
+      "ip_adapter_scale": 0.08,
+      "controlnet_scale": 0.35,
+      "guidance_scale": 8.0
+    }
+  ],
+
+  "frames": [
+    {
+      "frame_id": "0001",
+      "character_id": "fox_tomi",
+      "text": "standing at the park entrance",
+      "expression": "happy face",
+      "scene_objects": "park gate, green trees, path, blue sky",
+      "pose_image": "data/poses/fox_tomi_openpose/pose_01_standing_front.png",
+      "caption": "Tomi ajunge la intrarea în parc."
+    },
+    {
+      "frame_id": "0002",
+      "character_id": "fox_tomi",
+      "text": "looking at a book on the grass",
+      "expression": "curious face",
+      "scene_objects": "open book on grass, trees, park bench",
+      "pose_image": "data/poses/fox_tomi_openpose/pose_21_picking_object_left.png",
+      "caption": "El observă o carte uitată pe iarbă."
+    },
+    {
+      "frame_id": "0003",
+      "character_id": "fox_tomi",
+      "text": "holding the book carefully",
+      "expression": "focused face",
+      "scene_objects": "book in hands, park path, trees",
+      "pose_image": "data/poses/fox_tomi_openpose/pose_24_holding_small_object_close.png",
+      "caption": "Tomi ridică atent cartea."
+    },
+    {
+      "frame_id": "0004",
+      "character_id": "fox_tomi",
+      "text": "walking toward a small library",
+      "expression": "determined face",
+      "scene_objects": "small library building, sidewalk, trees",
+      "pose_image": "data/poses/fox_tomi_openpose/pose_13_walking_left.png",
+      "caption": "El pornește spre bibliotecă."
+    },
+    {
+      "frame_id": "0005",
+      "character_id": "fox_tomi",
+      "text": "giving the book back at the library desk",
+      "expression": "proud happy face",
+      "scene_objects": "library desk, bookshelves, returned book",
+      "pose_image": "data/poses/fox_tomi_openpose/pose_26_reaching_left.png",
+      "caption": "Tomi returnează cartea la bibliotecă."
+    }
+  ]
+}

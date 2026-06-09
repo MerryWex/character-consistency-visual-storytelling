@@ -1,0 +1,44 @@
+{
+  "name": "Helena",
+  "trigger_token": "helenachar",
+  "canonical_reference": "canonical.png",
+
+  "identity_prompt": "young cartoon girl, long curly brown hair, large brown eyes, soft smile",
+  "outfit_prompt": "cream elegant dress, gold ribbon belt, light brown shoes",
+  "style_prompt": "clean 2D cartoon style, thick outlines, flat colors, storybook illustration",
+
+  "negative_prompt": "wrong character, wrong outfit, short hair, blonde hair, missing cream dress, photorealistic, anime, 3d render, blurry, deformed face, extra eyes, bad hands",
+
+  "attribute_colors": [
+    {
+      "name": "brown_hair",
+      "rgb": [110, 60, 35],
+      "weight": 0.35,
+      "tolerance": 75,
+      "boost": 12
+    },
+    {
+      "name": "cream_dress",
+      "rgb": [235, 220, 190],
+      "weight": 0.45,
+      "tolerance": 70,
+      "boost": 22
+    },
+    {
+      "name": "gold_belt",
+      "rgb": [210, 170, 80],
+      "weight": 0.20,
+      "tolerance": 70,
+      "boost": 15
+    }
+  ],
+
+  "required_attributes": [
+    "cream_dress"
+  ],
+
+  "min_required_attribute_score": 0.20,
+  "min_identity_score": 0.72,
+  "min_final_score": 0.68,
+  "max_regeneration_attempts": 1
+}

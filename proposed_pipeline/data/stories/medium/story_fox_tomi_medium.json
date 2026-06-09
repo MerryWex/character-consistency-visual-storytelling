@@ -1,0 +1,77 @@
+{
+  "global_style": "cute cartoon animal style, thick outlines, flat colors",
+  "global_negative": "photorealistic, anime, blurry, deformed, bad anatomy",
+
+  "meta": {
+    "seed": 8100,
+    "num_candidates": 12
+  },
+
+  "characters": [
+    {
+      "id": "fox_tomi",
+      "lora_path": "loras/fox_tomi",
+      "lora_scale": 0.95,
+      "ip_adapter_scale": 0.08,
+      "controlnet_scale": 0.35,
+      "guidance_scale": 8.0
+    }
+  ],
+
+  "frames": [
+    {
+      "frame_id": "0001",
+      "character_id": "fox_tomi",
+      "text": "standing near a park fountain",
+      "expression": "happy face",
+      "scene_objects": "park fountain, trees, path",
+      "pose_image": "data/poses/fox_tomi_openpose/pose_01_standing_front.png",
+      "caption": "Tomi ajunge lângă fântâna din parc."
+    },
+    {
+      "frame_id": "0002",
+      "character_id": "fox_tomi",
+      "text": "pointing at a wooden sign",
+      "expression": "focused face",
+      "scene_objects": "wooden sign, path, trees",
+      "pose_image": "data/poses/fox_tomi_openpose/pose_09_pointing_left.png",
+      "caption": "El observă un indicator spre bibliotecă."
+    },
+    {
+      "frame_id": "0003",
+      "character_id": "fox_tomi",
+      "text": "picking up a dropped notebook",
+      "expression": "surprised face",
+      "scene_objects": "notebook on grass, flowers",
+      "pose_image": "data/poses/fox_tomi_openpose/pose_21_picking_object_left.png",
+      "caption": "Tomi găsește un caiet pierdut pe alee."
+    },
+    {
+      "frame_id": "0004",
+      "character_id": "fox_tomi",
+      "text": "running toward the library door",
+      "expression": "determined face",
+      "scene_objects": "small library building, trees",
+      "pose_image": "data/poses/fox_tomi_openpose/pose_15_running_left.png",
+      "caption": "El aleargă spre intrarea bibliotecii."
+    },
+    {
+      "frame_id": "0005",
+      "character_id": "fox_tomi",
+      "text": "pushing open the library door",
+      "expression": "focused face",
+      "scene_objects": "wooden door, books poster",
+      "pose_image": "data/poses/fox_tomi_openpose/pose_28_pushing_door_left.png",
+      "caption": "Tomi deschide ușa bibliotecii."
+    },
+    {
+      "frame_id": "0006",
+      "character_id": "fox_tomi",
+      "text": "giving the notebook at the library desk",
+      "expression": "happy face",
+      "scene_objects": "library desk, bookshelves",
+      "pose_image": "data/poses/fox_tomi_openpose/pose_26_reaching_left.png",
+      "caption": "Tomi returnează caietul la bibliotecă."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Mabel Pines",
+  "trigger_token": "mblchar",
+  "canonical_reference": "canonical.png",
+  "required_attributes": ["pink_sweater", "purple_skirt"],
+  "min_required_attribute_score": 0.25,
+  "min_identity_score": 0.82,
+  "min_final_score": 0.72,
+  "max_regeneration_attempts": 1,
+
+
+  "identity_prompt": "cartoon girl, long brown hair, pink headband, large round eyes",
+  "outfit_prompt": "pink sweater, rainbow star, purple skirt",
+  "style_prompt": "clean 2D cartoon style, thick outlines, flat colors",
+
+  "negative_prompt": "different character, different outfit, wrong clothes, bad eyes, deformed face, photorealistic, anime, 3d render, blurry",
+
+  "attribute_colors": [
+    {
+      "name": "pink_sweater",
+      "rgb": [235, 80, 130],
+      "weight": 0.45,
+      "tolerance": 75,
+      "boost": 14
+    },
+    {
+      "name": "purple_skirt",
+      "rgb": [95, 55, 135],
+      "weight": 0.30,
+      "tolerance": 75,
+      "boost": 20
+    },
+    {
+      "name": "brown_hair",
+      "rgb": [100, 55, 30],
+      "weight": 0.25,
+      "tolerance": 75,
+      "boost": 14
+    }
+  ]
+}

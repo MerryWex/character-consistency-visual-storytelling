@@ -1,0 +1,78 @@
+{
+  "global_style": "clean 2D cartoon style, thick outlines, flat colors",
+  "global_negative": "photorealistic, anime, 3d render, blurry, low quality, deformed, bad hands, different outfit",
+
+  "meta": {
+    "seed": 3030,
+    "num_candidates": 12
+  },
+
+  "characters": [
+    {
+      "id": "mabel",
+      "lora_path": "loras/mabel",
+      "lora_scale": 0.95,
+      "ip_adapter_scale": 0.08,
+      "controlnet_scale": 0.35,
+      "guidance_scale": 8.0
+    }
+  ],
+
+  "frames": [
+    {
+      "frame_id": "0001",
+      "character_id": "mabel",
+      "text": "standing outside a mystery shop",
+      "expression": "happy face",
+      "location": "outside shop",
+      "camera": "full body shot",
+      "scene_objects": "wooden mystery shop, colorful sign",
+      "pose_image": "data/poses/mabel_openpose/pose_05_hand_up_left.png",
+      "caption": "Mabel ajunge la un magazin misterios."
+    },
+    {
+      "frame_id": "0002",
+      "character_id": "mabel",
+      "text": "looking at an old key on the counter",
+      "expression": "surprised face",
+      "location": "inside shop",
+      "camera": "medium shot",
+      "scene_objects": "wooden counter, old golden key, shelves",
+      "pose_image": "data/poses/mabel_openpose/pose_21_picking_object_left.png",
+      "caption": "Pe tejghea, ea găsește o cheie veche."
+    },
+    {
+      "frame_id": "0003",
+      "character_id": "mabel",
+      "text": "holding an old golden key",
+      "expression": "focused face",
+      "location": "inside shop",
+      "camera": "medium shot",
+      "scene_objects": "small golden key, wooden counter, shelves",
+      "pose_image": "data/poses/mabel_openpose/pose_25_holding_key.png",
+      "caption": "Mabel analizează cheia misterioasă."
+    },
+    {
+      "frame_id": "0004",
+      "character_id": "mabel",
+      "text": "looking through a tiny open door",
+      "expression": "amazed face",
+      "location": "inside shop",
+      "camera": "medium shot",
+      "scene_objects": "tiny open door, warm yellow light, wooden wall",
+      "pose_image": "data/poses/mabel_openpose/pose_20_peeking.png",
+      "caption": "Dincolo de ușă apar lumini calde."
+    },
+    {
+      "frame_id": "0005",
+      "character_id": "mabel",
+      "text": "holding a tiny friendly creature",
+      "expression": "delighted face",
+      "location": "inside shop",
+      "camera": "medium shot",
+      "scene_objects": "tiny creature, wooden shelves, warm light",
+      "pose_image": "data/poses/mabel_openpose/pose_24_holding_small_object_close.png",
+      "caption": "Mabel găsește o creatură mică și prietenoasă."
+    }
+  ]
+}

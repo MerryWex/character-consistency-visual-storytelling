@@ -1,0 +1,77 @@
+{
+  "global_style": "cute sci-fi cartoon style, cinematic lighting",
+  "global_negative": "photorealistic, horror, blurry, deformed",
+
+  "meta": {
+    "seed": 9200,
+    "num_candidates": 14
+  },
+
+  "characters": [
+    {
+      "id": "robot_riki",
+      "lora_path": "loras/robot_riki",
+      "lora_scale": 0.95,
+      "ip_adapter_scale": 0.08,
+      "controlnet_scale": 0.35,
+      "guidance_scale": 8.0
+    }
+  ],
+
+  "frames": [
+    {
+      "frame_id": "0001",
+      "character_id": "robot_riki",
+      "text": "walking through a crowded city market",
+      "expression": "friendly face",
+      "scene_objects": "crowd, holographic signs, market stalls",
+      "pose_image": "data/poses/robot_riki_openpose/pose_13_walking_left.png",
+      "caption": "Riki traversează o piață aglomerată."
+    },
+    {
+      "frame_id": "0002",
+      "character_id": "robot_riki",
+      "text": "holding a glowing crystal close to his face",
+      "expression": "curious face",
+      "scene_objects": "blue crystal, metallic reflections",
+      "pose_image": "data/poses/robot_riki_openpose/pose_24_holding_small_object_close.png",
+      "caption": "El descoperă un cristal luminos."
+    },
+    {
+      "frame_id": "0003",
+      "character_id": "robot_riki",
+      "text": "running in heavy rain",
+      "expression": "worried face",
+      "scene_objects": "rain, reflections, storm clouds",
+      "pose_image": "data/poses/robot_riki_openpose/pose_15_running_left.png",
+      "caption": "Riki fuge prin ploaie."
+    },
+    {
+      "frame_id": "0004",
+      "character_id": "robot_riki",
+      "text": "peeking behind a large metallic door",
+      "expression": "focused face",
+      "scene_objects": "dark corridor, metallic door",
+      "pose_image": "data/poses/robot_riki_openpose/pose_20_peeking.png",
+      "caption": "El privește atent dincolo de ușă."
+    },
+    {
+      "frame_id": "0005",
+      "character_id": "robot_riki",
+      "text": "reaching toward floating blue holograms",
+      "expression": "amazed face",
+      "scene_objects": "floating holograms, glowing particles",
+      "pose_image": "data/poses/robot_riki_openpose/pose_26_reaching_left.png",
+      "caption": "Riki încearcă să atingă hologramele."
+    },
+    {
+      "frame_id": "0006",
+      "character_id": "robot_riki",
+      "text": "standing in a futuristic library with many robots",
+      "expression": "happy face",
+      "scene_objects": "robot library, holographic books",
+      "pose_image": "data/poses/robot_riki_openpose/pose_01_standing_front.png",
+      "caption": "Riki ajunge în siguranță la bibliotecă."
+    }
+  ]
+}

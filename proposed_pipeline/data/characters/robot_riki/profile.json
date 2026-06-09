@@ -1,0 +1,41 @@
+{
+  "name": "Robo Riki",
+  "trigger_token": "rikichar",
+  "canonical_reference": "canonical.png",
+
+  "identity_prompt": "small friendly cartoon robot, round white head, large blue glowing eyes, small smiling mouth, white and light gray metal body, blue glowing chest circle",
+  "outfit_prompt": "white metal body, light gray arms and legs, blue glowing details, round robot ears",
+  "style_prompt": "cute clean 2D cartoon robot style, rounded shapes, soft highlights",
+
+  "negative_prompt": "wrong character, organic human, animal, red scarf, yellow button, clothes, hair, fur, photorealistic, horror, blurry, deformed body, extra limbs, bad eyes",
+
+  "attribute_colors": [
+    {
+      "name": "white_body",
+      "rgb": [235, 238, 238],
+      "weight": 0.35,
+      "tolerance": 65,
+      "boost": 12
+    },
+    {
+      "name": "light_gray_metal",
+      "rgb": [170, 175, 180],
+      "weight": 0.25,
+      "tolerance": 70,
+      "boost": 10
+    },
+    {
+      "name": "blue_glow",
+      "rgb": [0, 170, 240],
+      "weight": 0.40,
+      "tolerance": 80,
+      "boost": 22
+    }
+  ],
+
+  "required_attributes": ["white_body", "blue_glow"],
+  "min_required_attribute_score": 0.18,
+  "min_identity_score": 0.68,
+  "min_final_score": 0.62,
+  "max_regeneration_attempts": 1
+}

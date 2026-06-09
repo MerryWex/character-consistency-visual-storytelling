@@ -1,0 +1,40 @@
+{
+  "name": "Bart Simpson",
+  "trigger_token": "brtchar",
+  "canonical_reference": "canonical.png",
+
+  "identity_prompt": "cartoon boy, yellow skin, spiky yellow head, round eyes",
+  "outfit_prompt": "orange t-shirt, blue shorts, blue shoes",
+  "style_prompt": "clean 2D cartoon style, thick outlines, flat colors",
+
+  "negative_prompt": "wrong character, wrong outfit, blue shirt, yellow shirt, red shorts, missing orange shirt, missing blue shorts, smooth hair, round hair, photorealistic, anime, 3d render, blurry, deformed face",
+
+  "attribute_colors": [
+    {
+      "name": "yellow_skin",
+      "rgb": [245, 215, 45],
+      "weight": 0.25,
+      "tolerance": 65,
+      "boost": 8
+    },
+    {
+      "name": "orange_shirt",
+      "rgb": [230, 90, 35],
+      "weight": 0.40,
+      "tolerance": 55,
+      "boost": 28
+    },
+    {
+      "name": "blue_shorts",
+      "rgb": [40, 120, 210],
+      "weight": 0.35,
+      "tolerance": 70,
+      "boost": 18
+    }
+  ],
+
+  "required_attributes": ["orange_shirt", "blue_shorts"],
+  "min_required_attribute_score": 0.25,
+  "min_identity_score": 0.72,
+  "min_final_score": 0.65
+}

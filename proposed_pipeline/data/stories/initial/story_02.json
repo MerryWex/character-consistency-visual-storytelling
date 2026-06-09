@@ -1,0 +1,75 @@
+{
+  "global_style": "clean 2D cartoon illustration, consistent Gravity Falls style",
+  "global_negative": "photorealistic, blurry, deformed, ugly, low quality, 3d render, anime",
+  "meta": {
+    "seed": 2024,
+    "num_candidates": 6
+  },
+  "characters": [
+    {
+      "id": "mabel"
+    }
+  ],
+  "frames": [
+    {
+      "frame_id": "0001",
+      "character_id": "mabel",
+      "text": "walking through the forest and noticing a strange glowing map on the ground",
+      "expression": "curious expression",
+      "pose": "kneeling slightly, one hand reaching toward the map",
+      "location": "forest path",
+      "time": "day",
+      "camera": "medium shot",
+      "scene_objects": "glowing map, pine trees",
+      "caption": "Mabel găsește o hartă misterioasă în pădure."
+    },
+    {
+      "frame_id": "0002",
+      "character_id": "mabel",
+      "text": "holding the glowing map with both hands and looking excited",
+      "expression": "excited expression",
+      "pose": "holding the map close to her chest",
+      "location": "forest path",
+      "time": "day",
+      "camera": "medium close shot",
+      "scene_objects": "glowing map, sparkles",
+      "caption": "Harta începe să strălucească, iar Mabel devine entuziasmată."
+    },
+    {
+      "frame_id": "0003",
+      "character_id": "mabel",
+      "text": "following the map toward a hidden cave entrance",
+      "expression": "determined expression",
+      "pose": "walking forward while pointing ahead",
+      "location": "rocky cave entrance",
+      "time": "day",
+      "camera": "full body shot",
+      "scene_objects": "cave entrance, glowing map",
+      "caption": "Harta o conduce spre o peșteră ascunsă."
+    },
+    {
+      "frame_id": "0004",
+      "character_id": "mabel",
+      "text": "standing inside the cave and discovering glowing crystals",
+      "expression": "amazed expression",
+      "pose": "arms raised in surprise",
+      "location": "inside a crystal cave",
+      "time": "day",
+      "camera": "medium shot",
+      "scene_objects": "glowing crystals, cave walls",
+      "caption": "Înăuntru, Mabel descoperă cristale luminoase."
+    },
+    {
+      "frame_id": "0005",
+      "character_id": "mabel",
+      "text": "holding one small glowing crystal and smiling proudly",
+      "expression": "happy proud expression",
+      "pose": "holding a glowing crystal in one hand",
+      "location": "inside the crystal cave",
+      "time": "day",
+      "camera": "medium close shot",
+      "scene_objects": "small glowing crystal, sparkles",
+      "caption": "Mabel găsește un cristal magic."
+    }
+  ]
+}

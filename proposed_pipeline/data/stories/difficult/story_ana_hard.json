@@ -1,0 +1,77 @@
+{
+  "global_style": "soft anime-inspired cartoon style, pastel colors",
+  "global_negative": "photorealistic, blurry, bad anatomy, extra limbs",
+
+  "meta": {
+    "seed": 9200,
+    "num_candidates": 14
+  },
+
+  "characters": [
+    {
+      "id": "ana",
+      "lora_path": "loras/ana",
+      "lora_scale": 0.95,
+      "ip_adapter_scale": 0.08,
+      "controlnet_scale": 0.35,
+      "guidance_scale": 8.0
+    }
+  ],
+
+  "frames": [
+    {
+      "frame_id": "0001",
+      "character_id": "ana",
+      "text": "walking through a crowded city market",
+      "expression": "happy face",
+      "scene_objects": "market stalls, lanterns, crowd",
+      "pose_image": "data/poses/ana_openpose/pose_13_walking_left.png",
+      "caption": "Ana traversează o piață aglomerată."
+    },
+    {
+      "frame_id": "0002",
+      "character_id": "ana",
+      "text": "holding a glowing crystal close to her face",
+      "expression": "surprised face",
+      "scene_objects": "blue glowing crystal, shadows",
+      "pose_image": "data/poses/ana_openpose/pose_24_holding_small_object_close.png",
+      "caption": "Ea descoperă un cristal luminos."
+    },
+    {
+      "frame_id": "0003",
+      "character_id": "ana",
+      "text": "running in heavy rain",
+      "expression": "worried face",
+      "scene_objects": "rain, puddles, reflections",
+      "pose_image": "data/poses/ana_openpose/pose_15_running_left.png",
+      "caption": "Ana fuge prin ploaie."
+    },
+    {
+      "frame_id": "0004",
+      "character_id": "ana",
+      "text": "peeking behind a large wooden door",
+      "expression": "nervous face",
+      "scene_objects": "dark corridor, wooden door",
+      "pose_image": "data/poses/ana_openpose/pose_20_peeking.png",
+      "caption": "Ea privește atent dincolo de ușă."
+    },
+    {
+      "frame_id": "0005",
+      "character_id": "ana",
+      "text": "reaching toward floating magical lights",
+      "expression": "amazed face",
+      "scene_objects": "floating lights, magical particles",
+      "pose_image": "data/poses/ana_openpose/pose_26_reaching_left.png",
+      "caption": "Ana încearcă să atingă luminile misterioase."
+    },
+    {
+      "frame_id": "0006",
+      "character_id": "ana",
+      "text": "standing in a bright library with many people",
+      "expression": "happy face",
+      "scene_objects": "bookshelves, students, warm lighting",
+      "pose_image": "data/poses/ana_openpose/pose_01_standing_front.png",
+      "caption": "Ana ajunge în siguranță la bibliotecă."
+    }
+  ]
+}

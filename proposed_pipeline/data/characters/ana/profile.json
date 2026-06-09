@@ -1,0 +1,41 @@
+{
+  "name": "Ana",
+  "trigger_token": "anachar",
+  "canonical_reference": "canonical.png",
+
+  "identity_prompt": "young cartoon girl, long straight brown hair, large round brown eyes, soft warm smile",
+  "outfit_prompt": "cream short sleeve blouse with collar, light blue knee length skirt, brown sandals",
+  "style_prompt": "soft 2D cartoon style, clean outlines, pastel colors",
+
+  "negative_prompt": "wrong character, wrong outfit, braids, two braids, yellow hoodie, blue jeans, red shoes, short hair, blonde hair, photorealistic, 3d render, blurry, deformed face, bad eyes, bad hands",
+
+  "attribute_colors": [
+    {
+      "name": "brown_hair",
+      "rgb": [110, 65, 45],
+      "weight": 0.35,
+      "tolerance": 75,
+      "boost": 12
+    },
+    {
+      "name": "cream_blouse",
+      "rgb": [245, 235, 210],
+      "weight": 0.35,
+      "tolerance": 65,
+      "boost": 18
+    },
+    {
+      "name": "light_blue_skirt",
+      "rgb": [145, 165, 180],
+      "weight": 0.30,
+      "tolerance": 70,
+      "boost": 18
+    }
+  ],
+
+  "required_attributes": ["cream_blouse", "light_blue_skirt"],
+  "min_required_attribute_score": 0.18,
+  "min_identity_score": 0.68,
+  "min_final_score": 0.62,
+  "max_regeneration_attempts": 1
+}

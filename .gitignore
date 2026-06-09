@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+outputs/
+results/
+results_*/
+loras/
+checkpoints/
+*.ckpt
+*.safetensors
+*.log
+.vscode/
+.idea/

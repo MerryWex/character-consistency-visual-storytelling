@@ -1,0 +1,27 @@
+{
+  "name": "Tomi the Fox",
+  "trigger_token": "tomichar",
+  "canonical_reference": "canonical.png",
+
+  "identity_prompt": "friendly cartoon fox, orange fur, white muzzle, pointy ears, fluffy tail",
+  "outfit_prompt": "",
+  "style_prompt": "clean 2D cartoon style, thick outlines, flat colors",
+
+  "negative_prompt": "wrong character, human, robot, wrong outfit, clothes, photorealistic, anime, 3d render, blurry, deformed face",
+
+  "attribute_colors": [
+    {
+      "name": "orange_fur",
+      "rgb": [220, 110, 35],
+      "weight": 0.35,
+      "tolerance": 70,
+      "boost": 10
+    }
+  ],
+
+  "required_attributes": ["orange_fur"],
+  "min_required_attribute_score": 0.22,
+  "min_identity_score": 0.70,
+  "min_final_score": 0.65,
+  "max_regeneration_attempts": 1
+}

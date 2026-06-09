@@ -1,0 +1,70 @@
+{
+  "global_style": "clean 2D cartoon illustration, consistent Gravity Falls style, thick black outlines, simple shading, no realism, consistent character design",
+  "global_negative": "photorealistic, blurry, deformed, ugly, low quality, 3d render",
+  "meta": {
+    "seed": 1234,
+    "num_candidates": 6
+  },
+  "characters": [
+    {
+      "id": "mabel"
+    }
+  ],
+  "frames": [
+    {
+      "frame_id": "0001",
+      "character_id": "mabel",
+      "text": "standing in front of the cabin and smiling",
+      "expression": "happy expression",
+      "pose": "both hands raised near the chest",
+      "location": "forest clearing near a wooden cabin",
+      "time": "day",
+      "camera": "full body shot",
+      "scene_objects": "wooden cabin, pine trees"
+    },
+    {
+      "frame_id": "0002",
+      "character_id": "mabel",
+      "text": "turning toward the cabin door with curiosity",
+      "expression": "surprised expression",
+      "pose": "body turned slightly left, one hand close to the chest",
+      "location": "cabin entrance",
+      "time": "day",
+      "camera": "close-up shot, face centered",
+      "scene_objects": "door frame, wooden wall"
+    },
+    {
+      "frame_id": "0003",
+      "character_id": "mabel",
+      "text": "leaning forward into the doorway, eyes wide, mouth open, one hand touching the door frame",
+      "expression": "curious expression",
+      "pose": "head tilted slightly forward",
+      "location": "cabin doorway",
+      "time": "day",
+      "camera": "medium shot",
+      "scene_objects": "open door, dark interior"
+    },
+    {
+      "frame_id": "0004",
+      "character_id": "mabel",
+      "text": "reacting with excitement after seeing something inside",
+      "expression": "excited expression",
+      "pose": "mouth open, one hand raised",
+      "location": "inside the cabin entrance",
+      "time": "day",
+      "camera": "medium close shot",
+      "scene_objects": "glowing object, wooden furniture"
+    },
+    {
+      "frame_id": "0005",
+      "character_id": "mabel",
+      "text": "holding a glowing star-shaped object and smiling",
+      "expression": "delighted expression",
+      "pose": "holding the object with both hands",
+      "location": "inside the cabin",
+      "time": "day",
+      "camera": "medium shot",
+      "scene_objects": "glowing star object, wooden walls"
+    }
+  ]
+}
